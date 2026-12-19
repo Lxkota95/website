@@ -1,4 +1,4 @@
-// Colour theme: applied before the page paints (this script loads in <head>), then the footer
+// Color theme: applied before the page paints (this script loads in <head>), then the footer
 // buttons switch it. Storage can be unavailable (private windows, blocked site data), so every
 // access is guarded and the default theme still works without it.
 (function () {
