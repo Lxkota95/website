@@ -1,6 +1,6 @@
 # website
 Source of [lxkota.com](https://lxkota.com): a static site built by a small Go generator from
-`site.toml` and markdown, styled as a monospace grid with terminal colour themes.
+`site.toml` and markdown, styled as a monospace grid with terminal color themes.
 
 ## Editing
 - `site.toml`: name, role, projects table, toolbox, contact. Unknown keys fail the build.

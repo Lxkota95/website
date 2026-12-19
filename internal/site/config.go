@@ -26,7 +26,7 @@ type Project struct {
 	Name      string `toml:"name"`
 	Lang      string `toml:"lang"`
 	State     string `toml:"state"`  // shown text, e.g. "v0.3.0" or "active"
-	Status    string `toml:"status"` // drives the colour: one of validStatuses
+	Status    string `toml:"status"` // drives the color: one of validStatuses
 	What      string `toml:"what"`
 	Repo      string `toml:"repo"`       // optional: links the project name
 	LinkLabel string `toml:"link_label"` // optional: the right-hand link
