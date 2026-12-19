@@ -2,9 +2,9 @@
 # Build with `go run ./cmd/site build`, preview with `go run ./cmd/site serve`.
 
 name = "Jack Coleman"
-role = "Staff Platform Engineer — FinTech"
+role = "Head of Platform Engineering · IEX"
 location = "NYC"
-description = "Jack Coleman — Staff Platform Engineer in FinTech, NYC"
+description = "Jack Coleman, Head of Platform Engineering at IEX in New York"
 
 # status: "release" (a published version), "active", "learning" (built to learn, from a course),
 # "design" or "done" (finished; no more work planned). `next` is shown when the row is opened.
@@ -105,11 +105,11 @@ what = "An eBPF observability tool: tracing in the kernel with aya"
 
 [[toolbox]]
 key = "languages"
-value = "Rust · Go · Python · Bash"
+value = "Rust · Go · Python · Bash · kdb+/q"
 
 [[toolbox]]
 key = "platform"
-value = "Linux · Ansible · containers · CI/CD · observability"
+value = "Linux · bare metal · Ansible · Terraform · CI/CD · observability"
 
 [[toolbox]]
 key = "daily"
